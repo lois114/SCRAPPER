@@ -1,0 +1,5 @@
+gradio
+playwright
+requests
+openpyxl
+deep-translator
